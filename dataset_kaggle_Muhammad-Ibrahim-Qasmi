@@ -1,0 +1,7 @@
+import kagglehub
+
+# Download latest version
+path = kagglehub.dataset_download("ibrahimqasimi/languages-of-the-world-8612-languages")
+
+print("Path to dataset files:", path)
+  
